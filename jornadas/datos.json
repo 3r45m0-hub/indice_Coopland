@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-27T21:24:56Z",
+ "generado": "2026-11-29T02:24:50Z",
  "unidades": [
   {
    "unidad": "HGZ 1",
@@ -26,20 +26,24 @@
    "planeados": 20,
    "intervenidos": null,
    "jornadas": 1,
-   "pacientes": 20,
-   "realizados": 9,
+   "pacientes": 31,
+   "realizados": 19,
    "no_realizados": 0,
    "turnos": {
     "Nocturno": 10,
-    "Vespertino": 4,
-    "Matutino": 6
+    "Vespertino": 8,
+    "Matutino": 13
    },
    "cirugias": {
     "Plastia inguinal bilateral": 1,
     "Plastia umbilical": 6,
     "Plastia inguinal": 2,
     "Plastia abdominal": 1,
-    "Artroplastia total de rodilla": 10
+    "Artroplastia total de rodilla": 11,
+    "Colecistectomía": 5,
+    "Artroscopia": 3,
+    "Artoscopia": 1,
+    "Remplazo total de cadera": 1
    }
   },
   {
