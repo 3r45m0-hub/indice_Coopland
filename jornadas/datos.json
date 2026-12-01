@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T19:25:54Z",
+ "generado": "2026-12-01T13:24:59Z",
  "unidades": [
   {
    "unidad": "HGZ 1",
@@ -17,7 +17,7 @@
    },
    "cirugias": {
     "Histerectomía": 10,
-    "Hernioplastia": 4,
+    "Hernioplastía": 4,
     "Colecistectomía": 4
    }
   },
@@ -39,10 +39,9 @@
     "Plastia umbilical": 6,
     "Plastia inguinal": 2,
     "Plastia abdominal": 1,
-    "Artroplastia total de rodilla": 11,
+    "Artroplastía total de rodilla": 11,
     "Colecistectomía": 5,
-    "Artroscopia": 3,
-    "Artoscopia": 1,
+    "Artroscopía": 4,
     "Remplazo total de cadera": 1
    }
   },
@@ -74,8 +73,7 @@
     "Colecistectomía": 21,
     "Hernia": 8,
     "Colecistectomía lap": 7,
-    "Hernia inguinial": 1,
-    "Hernia inguinal": 4
+    "Hernia inguinal": 5
    }
   },
   {
@@ -100,7 +98,7 @@
    "turnos": {},
    "cirugias": {
     "Colecistectomía": 4,
-    "Hernioplastia": 6
+    "Hernioplastía": 6
    }
   }
  ]
