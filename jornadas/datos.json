@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T19:26:28Z",
+ "generado": "2026-12-02T20:25:33Z",
  "unidades": [
   {
    "unidad": "HGZ 1",
@@ -50,19 +50,11 @@
    "planeados": 10,
    "intervenidos": 7,
    "jornadas": 1,
-   "pacientes": 10,
-   "realizados": 7,
-   "no_realizados": 3,
-   "turnos": {
-    "Nocturno": 10
-   },
-   "cirugias": {
-    "Hernia inguinal unilateral": 4,
-    "Hernia umbilical": 1,
-    "Hernia incisional": 3,
-    "Hernia inguinal": 1,
-    "Hernia abdominal": 1
-   }
+   "pacientes": 0,
+   "realizados": 0,
+   "no_realizados": 0,
+   "turnos": {},
+   "cirugias": {}
   },
   {
    "unidad": "HGZ 50",
